@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petal Corner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top">
+    <div class="wrap flex">
+      <strong>Petal Corner</strong>
+      <div>
+        <a href="#shop">Flowers</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="wrap flex">
+      <div>
+        <h1>Fresh flowers for every occasion</h1>
+        <p>Hand-picked bouquets made the same day.</p>
+        <a href="#shop">See our bouquets</a>
+      </div>
+      <img src="assets/flower.svg" alt="A purple flower">
+    </div>
+  </div>
+
+    <section class="wrap" id="shop">
+      <h2>Our bouquets</h2>
+      <div class="filters">
+        <input type="search" id="search" placeholder="Search bouquets" aria-label="Search bouquets">
+        <select id="category" aria-label="Category">
+          <option value="all">All categories</option>
+          <option value="love">Love</option>
+          <option value="spring">Spring</option>
+          <option value="cheerful">Cheerful</option>
+        </select>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <h2> ask us</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Your message</label>
+        <input type="text" id="message" name="message" required>
+
+        <button class="btn" type="submit">Send</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+
+  <div class="bottom">© 2026 Petal Corner</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
